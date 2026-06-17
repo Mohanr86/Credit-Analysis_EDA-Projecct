@@ -1,4 +1,4 @@
-# German Credit Data Analysis using Exploratory Data Analysis (EDA)
+# Credit Data Analysis using Exploratory Data Analysis (EDA)
 
 ## Project Overview
 This project performs Exploratory Data Analysis (EDA) on the German Credit Dataset to understand customer demographics, financial behavior, and factors influencing credit risk. The analysis includes data preprocessing, statistical analysis, visualization, outlier detection, and feature engineering to derive meaningful business insights.
